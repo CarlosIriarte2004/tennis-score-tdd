@@ -19,17 +19,36 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "eb9db3b09e2fd2b293a471228c775b5e22d465e0",
     "author": "Carlitos",
     "commit": {
       "date": "2025-08-31T03:42:55.000Z",
       "message": "feat(tennis): implementación básica para marcador Love-Love (verde)",
-      "url": "https://github.com/UCB-TallerDeDesarrollo/TDDLabBaseProject/commit/HEAD"
+      "url": "https://github.com/UCB-TallerDeDesarrollo/TDDLabBaseProject/commit/eb9db3b09e2fd2b293a471228c775b5e22d465e0"
     },
     "stats": {
       "total": 44,
       "additions": 44,
       "deletions": 0,
+      "date": "2025-08-31"
+    },
+    "coverage": 87.1,
+    "test_count": 10,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Carlitos",
+    "commit": {
+      "date": "2025-08-31T03:51:09.000Z",
+      "message": "fix(tennis): marcador inicial corregido de 40-Love a Love-Love",
+      "url": "https://github.com/UCB-TallerDeDesarrollo/TDDLabBaseProject/commit/HEAD"
+    },
+    "stats": {
+      "total": 39,
+      "additions": 22,
+      "deletions": 17,
       "date": "2025-08-31"
     },
     "coverage": 87.1,
