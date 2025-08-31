@@ -1,15 +1,34 @@
 [
   {
-    "sha": "HEAD",
+    "sha": "ae36112e035815d509ee3818e9057aae1e55200d",
     "author": "Carlitos",
     "commit": {
       "date": "2025-08-31T03:42:49.000Z",
       "message": "test(tennis): escenario inicial Love-Love (rojo)",
-      "url": "https://github.com/UCB-TallerDeDesarrollo/TDDLabBaseProject/commit/HEAD"
+      "url": "https://github.com/UCB-TallerDeDesarrollo/TDDLabBaseProject/commit/ae36112e035815d509ee3818e9057aae1e55200d"
     },
     "stats": {
       "total": 89,
       "additions": 89,
+      "deletions": 0,
+      "date": "2025-08-31"
+    },
+    "coverage": 87.1,
+    "test_count": 10,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Carlitos",
+    "commit": {
+      "date": "2025-08-31T03:42:55.000Z",
+      "message": "feat(tennis): implementación básica para marcador Love-Love (verde)",
+      "url": "https://github.com/UCB-TallerDeDesarrollo/TDDLabBaseProject/commit/HEAD"
+    },
+    "stats": {
+      "total": 44,
+      "additions": 44,
       "deletions": 0,
       "date": "2025-08-31"
     },
