@@ -1,0 +1,21 @@
+[
+  {
+    "sha": "HEAD",
+    "author": "Carlitos",
+    "commit": {
+      "date": "2025-08-31T03:42:49.000Z",
+      "message": "test(tennis): escenario inicial Love-Love (rojo)",
+      "url": "https://github.com/UCB-TallerDeDesarrollo/TDDLabBaseProject/commit/HEAD"
+    },
+    "stats": {
+      "total": 89,
+      "additions": 89,
+      "deletions": 0,
+      "date": "2025-08-31"
+    },
+    "coverage": 87.1,
+    "test_count": 10,
+    "failed_tests": 0,
+    "conclusion": "success"
+  }
+]
